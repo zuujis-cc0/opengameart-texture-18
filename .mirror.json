@@ -1,5 +1,9 @@
 {
- "assets": {},
+ "assets": {
+  "free-texture-resource-pack-moss-rock-patterns-and-misc": "bc9b767ed53bad59da26be72bcefcb3437f177aa",
+  "free-texture-resource-pack-nature-patterns-various-other": "7756a14c04ed8a5603a83a11fd2e1497d95a8b6a",
+  "free-texture-resource-pack-walls-windows-doors-and-textile": "2e250e1378c7b42d61d553506dffed7a55b4c8bb"
+ },
  "license": "https://creativecommons.org/publicdomain/zero/1.0/",
  "site": "https://opengameart.org",
  "source": "opengameart",
